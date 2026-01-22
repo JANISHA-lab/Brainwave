@@ -1,0 +1,277 @@
+/* =================== BASE STYLES =================== */
+:root {
+  --purple: #6d28d9;
+  --red: #dc2626;
+  --beige: #f5f0e6;
+  --dark: #1f1f1f;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: var(--beige);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--purple);
+}
+
+h1, h2, h3, h4 {
+  margin-bottom: 15px;
+}
+
+/* =================== NAVBAR =================== */
+nav, .navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, var(--purple), var(--red));
+  color: white;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+nav a, .nav-links a {
+  margin-left: 15px;
+  color: white;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+nav a:hover, .nav-links a:hover {
+  transform: scale(1.1);
+}
+
+/* =================== HERO SECTION =================== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 600px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  margin-right: 15px;
+  transition: all 0.3s ease;
+}
+
+.hero-buttons button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--purple), var(--red));
+  color: white;
+}
+
+.secondary-btn {
+  background: white;
+  color: var(--purple);
+  border: 2px solid var(--purple);
+}
+
+/* =================== FEATURES =================== */
+.features {
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.feature-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* =================== TESTIMONIALS =================== */
+.testimonials {
+  padding: 80px 30px;
+  background: #f0e8ff;
+  text-align: center;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* =================== CTA =================== */
+.cta {
+  padding: 60px 30px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--purple), var(--red));
+  color: white;
+}
+
+.cta button {
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.cta button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* =================== FOOTER =================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--dark);
+  color: white;
+  box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
+
+/* =================== CARDS / GENERAL APP PAGES =================== */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* =================== BUTTONS =================== */
+button {
+  background: linear-gradient(135deg, var(--purple), var(--red));
+  color: white;
+  font-weight: 600;
+  padding: 12px 25px;
+  margin: 5px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #7b3fe5, #e33b3b);
+}
+
+
+/* =================== INPUTS =================== */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border: 2px solid var(--purple);
+  box-shadow: 0 0 8px rgba(109,40,217,0.3);
+  outline: none;
+}
+
+/* =================== TIMER / FLASHCARDS / QUIZZES =================== */
+#timer, #time {
+  font-size: 36px;
+  margin: 20px 0;
+  transition: transform 0.2s ease;
+}
+
+#timer:hover, #time:hover {
+  transform: scale(1.05);
+}
+
+#flashcard, #card, #question {
+  font-size: 22px;
+  margin: 20px 0;
+  transition: transform 0.2s ease;
+}
+
+#flashcard:hover, #card:hover, #question:hover {
+  transform: scale(1.03);
+}
+
+/* =================== LOGIN / SIGNUP =================== */
+.container {
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+  animation: fadeInUp 1s ease;
+}
+
+.container input {
+  display: block;
+}
+
+.container button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* =================== ANIMATIONS =================== */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

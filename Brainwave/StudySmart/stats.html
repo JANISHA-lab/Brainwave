@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Stats</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <h2>Statistics</h2>
+  <a href="dashboard.html">Back</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h3>Total Study Time</h3>
+    <p><span id="total"></span> minutes</p>
+  </div>
+</div>
+
+<script>
+  document.getElementById("total").innerText =
+    localStorage.getItem("study") || 0;
+</script>
+
+</body>
+</html>
